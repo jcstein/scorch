@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:56:59.660Z",
+  "generatedAt": "2026-12-06T23:46:44.436Z",
   "results": [
     {
       "id": "nasa-firms",
@@ -9,12 +9,12 @@
       "statusText": "OK",
       "finalUrl": "https://firms.modaps.eosdis.nasa.gov/map/",
       "method": "HEAD",
-      "lastModified": "Thu, 03 Dec 2026 20:07:28 GMT",
-      "etag": "\"6b11cc00-1851\"",
+      "lastModified": "Thu, 03 Dec 2026 20:07:35 GMT",
+      "etag": "\"6b11cc07-1851\"",
       "cacheControl": "no-cache",
       "contentType": "text/html",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 644
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 402
     },
     {
       "id": "ceobs-iran-update",
@@ -28,8 +28,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 3026
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 3191
     },
     {
       "id": "acled-hormuz-oil",
@@ -43,8 +43,8 @@
       "etag": null,
       "cacheControl": "max-age=1800, public",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 282
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 251
     },
     {
       "id": "acled-me-daily-strikes",
@@ -58,8 +58,8 @@
       "etag": null,
       "cacheControl": "max-age=1800, public",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 249
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 261
     },
     {
       "id": "world-bank-flaring",
@@ -73,8 +73,8 @@
       "etag": null,
       "cacheControl": "public, max-age=1",
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 80
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 152
     },
     {
       "id": "emit-catalog",
@@ -88,8 +88,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 264,
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 390,
       "inconclusive": true,
       "note": "The server forbids both HEAD and GET from this checker."
     },
@@ -105,8 +105,8 @@
       "etag": null,
       "cacheControl": "private, max-age=0, must-revalidate, must-revalidate, no-cache, private",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 1077
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 743
     },
     {
       "id": "ceobs-ukraine",
@@ -120,8 +120,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 2079
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 2905
     },
     {
       "id": "airwars-gaza",
@@ -135,8 +135,8 @@
       "etag": null,
       "cacheControl": "public, max-age=0, must-revalidate, s-maxage=600, stale-while-revalidate=604800",
       "contentType": "text/html",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 554
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 986
     },
     {
       "id": "unosat-gaza-city",
@@ -150,8 +150,8 @@
       "etag": "\"68e63af9-2b566a\"",
       "cacheControl": "max-age=2592000, public, private",
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 500
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 550
     },
     {
       "id": "ceobs-sudan",
@@ -165,8 +165,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-06T14:56:59.660Z",
-      "responseTimeMs": 2320
+      "checkedAt": "2026-12-06T23:46:44.436Z",
+      "responseTimeMs": 2988
     }
   ]
 }
