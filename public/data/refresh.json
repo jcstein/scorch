@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-06T05:04:24.596Z",
+  "generatedAt": "2026-12-06T14:56:59.660Z",
   "totalSources": 11,
   "healthySources": 10,
   "failingSources": 0,
   "inconclusiveSources": 1,
-  "liveEventsTotal": 3412,
+  "liveEventsTotal": 2761,
   "liveEventsByType": {
-    "thermal": 3380,
+    "thermal": 2730,
     "conflict": 30,
-    "analysis": 2
+    "analysis": 1
   },
   "liveSourcesHealthy": 3,
   "liveSourcesTotal": 3,
   "scriptVersion": 4,
-  "zonesActive": 50,
-  "zonesTotal": 349
+  "zonesActive": 44,
+  "zonesTotal": 341
 }
