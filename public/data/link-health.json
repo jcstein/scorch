@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:39:37.446Z",
+  "generatedAt": "2026-12-17T04:03:15.024Z",
   "results": [
     {
       "id": "nasa-firms",
@@ -13,23 +13,24 @@
       "etag": "\"6b22a2ad-1851\"",
       "cacheControl": "no-cache",
       "contentType": "text/html",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 369
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 457
     },
     {
       "id": "ceobs-iran-update",
       "url": "https://ceobs.org/iran-war-environmental-risk-overview-as-of-27th-march/",
-      "ok": true,
-      "status": 200,
-      "statusText": "OK",
-      "finalUrl": "https://ceobs.org/iran-war-environmental-risk-overview-as-of-27th-march/",
-      "method": "HEAD",
+      "ok": false,
+      "status": null,
+      "statusText": null,
+      "finalUrl": null,
+      "method": "GET",
       "lastModified": null,
       "etag": null,
       "cacheControl": null,
-      "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 2163
+      "contentType": null,
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 774,
+      "error": "fetch failed"
     },
     {
       "id": "acled-hormuz-oil",
@@ -39,12 +40,12 @@
       "statusText": "OK",
       "finalUrl": "https://acleddata.com/expert-comment/strait-hormuz-becoming-safer-oil-flows-recover",
       "method": "HEAD",
-      "lastModified": "Wed, 16 Dec 2026 21:26:22 GMT",
+      "lastModified": null,
       "etag": null,
-      "cacheControl": "max-age=1800, public",
-      "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 323
+      "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
+      "contentType": "text/html",
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 239
     },
     {
       "id": "acled-me-daily-strikes",
@@ -54,12 +55,12 @@
       "statusText": "OK",
       "finalUrl": "https://acleddata.com/current-crises/daily-data-strikes-across-middle-east",
       "method": "HEAD",
-      "lastModified": "Wed, 16 Dec 2026 20:49:14 GMT",
+      "lastModified": null,
       "etag": null,
-      "cacheControl": "max-age=1800, public",
-      "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 289
+      "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
+      "contentType": "text/html",
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 195
     },
     {
       "id": "world-bank-flaring",
@@ -73,8 +74,8 @@
       "etag": null,
       "cacheControl": "public, max-age=1",
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 249
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 58
     },
     {
       "id": "emit-catalog",
@@ -88,8 +89,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 188,
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 91,
       "inconclusive": true,
       "note": "The server forbids both HEAD and GET from this checker."
     },
@@ -105,23 +106,24 @@
       "etag": null,
       "cacheControl": "private, max-age=0, must-revalidate, must-revalidate, no-cache, private",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 506
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 1306
     },
     {
       "id": "ceobs-ukraine",
       "url": "https://ceobs.org/ukraine-map/",
-      "ok": true,
-      "status": 200,
-      "statusText": "OK",
-      "finalUrl": "https://ceobs.org/ukraine-map/",
-      "method": "HEAD",
+      "ok": false,
+      "status": null,
+      "statusText": null,
+      "finalUrl": null,
+      "method": "GET",
       "lastModified": null,
       "etag": null,
       "cacheControl": null,
-      "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 1870
+      "contentType": null,
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 506,
+      "error": "fetch failed"
     },
     {
       "id": "airwars-gaza",
@@ -135,8 +137,8 @@
       "etag": null,
       "cacheControl": "public, max-age=0, must-revalidate, s-maxage=600, stale-while-revalidate=604800",
       "contentType": "text/html",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 1497
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 1573
     },
     {
       "id": "unosat-gaza-city",
@@ -150,23 +152,24 @@
       "etag": "\"68e63af9-2b566a\"",
       "cacheControl": "max-age=2592000, public, private",
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 760
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 1186
     },
     {
       "id": "ceobs-sudan",
       "url": "https://ceobs.org/the-environmental-costs-of-the-war-in-sudan/",
-      "ok": true,
-      "status": 200,
-      "statusText": "OK",
-      "finalUrl": "https://ceobs.org/the-environmental-costs-of-the-war-in-sudan/",
-      "method": "HEAD",
+      "ok": false,
+      "status": null,
+      "statusText": null,
+      "finalUrl": null,
+      "method": "GET",
       "lastModified": null,
       "etag": null,
       "cacheControl": null,
-      "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-16T23:39:37.446Z",
-      "responseTimeMs": 1801
+      "contentType": null,
+      "checkedAt": "2026-12-17T04:03:15.024Z",
+      "responseTimeMs": 504,
+      "error": "fetch failed"
     }
   ]
 }
