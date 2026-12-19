@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-19T16:19:42.189Z",
+  "generatedAt": "2026-12-19T20:45:06.464Z",
   "totalSources": 11,
-  "healthySources": 7,
-  "failingSources": 3,
+  "healthySources": 10,
+  "failingSources": 0,
   "inconclusiveSources": 1,
-  "liveEventsTotal": 4291,
+  "liveEventsTotal": 5456,
   "liveEventsByType": {
-    "thermal": 4261,
-    "conflict": 30
+    "thermal": 5425,
+    "conflict": 30,
+    "analysis": 1
   },
-  "liveSourcesHealthy": 2,
+  "liveSourcesHealthy": 3,
   "liveSourcesTotal": 3,
   "scriptVersion": 4,
-  "zonesActive": 155,
-  "zonesTotal": 263
+  "zonesActive": 159,
+  "zonesTotal": 269
 }
