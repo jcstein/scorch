@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T20:57:08.691Z",
+  "generatedAt": "2026-12-21T03:22:41.475Z",
   "totalSources": 11,
   "healthySources": 10,
   "failingSources": 0,
   "inconclusiveSources": 1,
-  "liveEventsTotal": 5100,
+  "liveEventsTotal": 5497,
   "liveEventsByType": {
-    "thermal": 5069,
+    "thermal": 5466,
     "conflict": 30,
     "analysis": 1
   },
