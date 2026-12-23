@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:13:58.230Z",
+  "generatedAt": "2026-12-23T12:55:45.718Z",
   "results": [
     {
       "id": "nasa-firms",
@@ -9,27 +9,28 @@
       "statusText": "OK",
       "finalUrl": "https://firms.modaps.eosdis.nasa.gov/map/",
       "method": "HEAD",
-      "lastModified": "Mon, 21 Dec 2026 22:11:19 GMT",
-      "etag": "\"6b29a407-1851\"",
+      "lastModified": "Mon, 21 Dec 2026 22:42:20 GMT",
+      "etag": "\"6b29ab4c-1851\"",
       "cacheControl": "no-cache",
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 641
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 471
     },
     {
       "id": "ceobs-iran-update",
       "url": "https://ceobs.org/iran-war-environmental-risk-overview-as-of-27th-march/",
-      "ok": true,
-      "status": 200,
-      "statusText": "OK",
-      "finalUrl": "https://ceobs.org/iran-war-environmental-risk-overview-as-of-27th-march/",
-      "method": "HEAD",
+      "ok": false,
+      "status": null,
+      "statusText": null,
+      "finalUrl": null,
+      "method": "GET",
       "lastModified": null,
       "etag": null,
       "cacheControl": null,
-      "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 2370
+      "contentType": null,
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 701,
+      "error": "fetch failed"
     },
     {
       "id": "acled-hormuz-oil",
@@ -39,12 +40,12 @@
       "statusText": "OK",
       "finalUrl": "https://acleddata.com/expert-comment/strait-hormuz-becoming-safer-oil-flows-recover",
       "method": "HEAD",
-      "lastModified": "Wed, 23 Dec 2026 03:45:28 GMT",
+      "lastModified": null,
       "etag": null,
-      "cacheControl": "max-age=1800, public",
-      "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 328
+      "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
+      "contentType": "text/html",
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 219
     },
     {
       "id": "acled-me-daily-strikes",
@@ -54,12 +55,12 @@
       "statusText": "OK",
       "finalUrl": "https://acleddata.com/current-crises/daily-data-strikes-across-middle-east",
       "method": "HEAD",
-      "lastModified": "Wed, 23 Dec 2026 03:09:49 GMT",
+      "lastModified": null,
       "etag": null,
-      "cacheControl": "max-age=1800, public",
-      "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 540
+      "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
+      "contentType": "text/html",
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 182
     },
     {
       "id": "world-bank-flaring",
@@ -69,12 +70,12 @@
       "statusText": "OK",
       "finalUrl": "https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data",
       "method": "HEAD",
-      "lastModified": "Fri, 18 Dec 2026 16:35:57 GMT",
+      "lastModified": "Wed, 23 Dec 2026 09:35:43 GMT",
       "etag": null,
       "cacheControl": "public, max-age=1",
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 149
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 126
     },
     {
       "id": "emit-catalog",
@@ -88,8 +89,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 239,
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 77,
       "inconclusive": true,
       "note": "The server forbids both HEAD and GET from this checker."
     },
@@ -105,23 +106,24 @@
       "etag": null,
       "cacheControl": "private, max-age=0, must-revalidate, must-revalidate, no-cache, private",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 963
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 1006
     },
     {
       "id": "ceobs-ukraine",
       "url": "https://ceobs.org/ukraine-map/",
-      "ok": true,
-      "status": 200,
-      "statusText": "OK",
-      "finalUrl": "https://ceobs.org/ukraine-map/",
-      "method": "HEAD",
+      "ok": false,
+      "status": null,
+      "statusText": null,
+      "finalUrl": null,
+      "method": "GET",
       "lastModified": null,
       "etag": null,
       "cacheControl": null,
-      "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 1947
+      "contentType": null,
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 505,
+      "error": "fetch failed"
     },
     {
       "id": "airwars-gaza",
@@ -135,8 +137,8 @@
       "etag": null,
       "cacheControl": "public, max-age=0, must-revalidate, s-maxage=600, stale-while-revalidate=604800",
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 1640
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 6176
     },
     {
       "id": "unosat-gaza-city",
@@ -150,23 +152,24 @@
       "etag": "\"68e63af9-2b566a\"",
       "cacheControl": "max-age=2592000, public, private",
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 798
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 865
     },
     {
       "id": "ceobs-sudan",
       "url": "https://ceobs.org/the-environmental-costs-of-the-war-in-sudan/",
-      "ok": true,
-      "status": 200,
-      "statusText": "OK",
-      "finalUrl": "https://ceobs.org/the-environmental-costs-of-the-war-in-sudan/",
-      "method": "HEAD",
+      "ok": false,
+      "status": null,
+      "statusText": null,
+      "finalUrl": null,
+      "method": "GET",
       "lastModified": null,
       "etag": null,
       "cacheControl": null,
-      "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-23T04:13:58.230Z",
-      "responseTimeMs": 1937
+      "contentType": null,
+      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "responseTimeMs": 505,
+      "error": "fetch failed"
     }
   ]
 }
