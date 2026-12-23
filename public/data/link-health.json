@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:55:45.718Z",
+  "generatedAt": "2026-12-23T22:27:32.111Z",
   "results": [
     {
       "id": "nasa-firms",
@@ -9,12 +9,12 @@
       "statusText": "OK",
       "finalUrl": "https://firms.modaps.eosdis.nasa.gov/map/",
       "method": "HEAD",
-      "lastModified": "Mon, 21 Dec 2026 22:42:20 GMT",
-      "etag": "\"6b29ab4c-1851\"",
+      "lastModified": "Tue, 22 Dec 2026 04:12:09 GMT",
+      "etag": "\"6b29f899-1851\"",
       "cacheControl": "no-cache",
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 471
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 476
     },
     {
       "id": "ceobs-iran-update",
@@ -28,8 +28,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": null,
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 701,
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 687,
       "error": "fetch failed"
     },
     {
@@ -44,8 +44,8 @@
       "etag": null,
       "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 219
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 211
     },
     {
       "id": "acled-me-daily-strikes",
@@ -59,8 +59,8 @@
       "etag": null,
       "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 182
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 191
     },
     {
       "id": "world-bank-flaring",
@@ -74,8 +74,8 @@
       "etag": null,
       "cacheControl": "public, max-age=1",
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 126
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 59
     },
     {
       "id": "emit-catalog",
@@ -89,8 +89,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 77,
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 89,
       "inconclusive": true,
       "note": "The server forbids both HEAD and GET from this checker."
     },
@@ -106,8 +106,8 @@
       "etag": null,
       "cacheControl": "private, max-age=0, must-revalidate, must-revalidate, no-cache, private",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 1006
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 1085
     },
     {
       "id": "ceobs-ukraine",
@@ -121,7 +121,7 @@
       "etag": null,
       "cacheControl": null,
       "contentType": null,
-      "checkedAt": "2026-12-23T12:55:45.718Z",
+      "checkedAt": "2026-12-23T22:27:32.111Z",
       "responseTimeMs": 505,
       "error": "fetch failed"
     },
@@ -137,8 +137,8 @@
       "etag": null,
       "cacheControl": "public, max-age=0, must-revalidate, s-maxage=600, stale-while-revalidate=604800",
       "contentType": "text/html",
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 6176
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 1069
     },
     {
       "id": "unosat-gaza-city",
@@ -152,8 +152,8 @@
       "etag": "\"68e63af9-2b566a\"",
       "cacheControl": "max-age=2592000, public, private",
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 865
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 1020
     },
     {
       "id": "ceobs-sudan",
@@ -167,8 +167,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": null,
-      "checkedAt": "2026-12-23T12:55:45.718Z",
-      "responseTimeMs": 505,
+      "checkedAt": "2026-12-23T22:27:32.111Z",
+      "responseTimeMs": 504,
       "error": "fetch failed"
     }
   ]
