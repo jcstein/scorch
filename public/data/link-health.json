@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:28:12.224Z",
+  "generatedAt": "2026-12-30T23:08:05.551Z",
   "results": [
     {
       "id": "nasa-firms",
@@ -9,12 +9,12 @@
       "statusText": "OK",
       "finalUrl": "https://firms.modaps.eosdis.nasa.gov/map/",
       "method": "HEAD",
-      "lastModified": "Mon, 21 Dec 2026 22:17:56 GMT",
-      "etag": "\"6b29a594-1851\"",
+      "lastModified": "Tue, 22 Dec 2026 04:12:09 GMT",
+      "etag": "\"6b29f899-1851\"",
       "cacheControl": "no-cache",
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 271
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 423
     },
     {
       "id": "ceobs-iran-update",
@@ -28,8 +28,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 2000
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 2640
     },
     {
       "id": "acled-hormuz-oil",
@@ -43,8 +43,8 @@
       "etag": null,
       "cacheControl": "max-age=1800, public",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 278
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 320
     },
     {
       "id": "acled-me-daily-strikes",
@@ -58,8 +58,8 @@
       "etag": null,
       "cacheControl": "max-age=1800, public",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 234
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 697
     },
     {
       "id": "world-bank-flaring",
@@ -73,8 +73,8 @@
       "etag": null,
       "cacheControl": "public, max-age=1",
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 124
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 87
     },
     {
       "id": "emit-catalog",
@@ -88,8 +88,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 261,
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 49,
       "inconclusive": true,
       "note": "The server forbids both HEAD and GET from this checker."
     },
@@ -105,8 +105,8 @@
       "etag": null,
       "cacheControl": "private, max-age=0, must-revalidate, must-revalidate, no-cache, private",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 705
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 909
     },
     {
       "id": "ceobs-ukraine",
@@ -120,8 +120,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 1726
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 1750
     },
     {
       "id": "airwars-gaza",
@@ -133,10 +133,10 @@
       "method": "GET",
       "lastModified": null,
       "etag": null,
-      "cacheControl": "public, max-age=0, must-revalidate, s-maxage=600, stale-while-revalidate=604800",
+      "cacheControl": "public, max-age=0, must-revalidate",
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 1550
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 1536
     },
     {
       "id": "unosat-gaza-city",
@@ -150,8 +150,8 @@
       "etag": "\"68e63af9-2b566a\"",
       "cacheControl": "max-age=2592000, public, private",
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 580
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 1602
     },
     {
       "id": "ceobs-sudan",
@@ -165,8 +165,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-30T13:28:12.224Z",
-      "responseTimeMs": 1568
+      "checkedAt": "2026-12-30T23:08:05.551Z",
+      "responseTimeMs": 1913
     }
   ]
 }
