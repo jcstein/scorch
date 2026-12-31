@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:33:21.489Z",
+  "generatedAt": "2026-12-31T13:43:05.710Z",
   "results": [
     {
       "id": "nasa-firms",
@@ -9,12 +9,12 @@
       "statusText": "OK",
       "finalUrl": "https://firms.modaps.eosdis.nasa.gov/map/",
       "method": "HEAD",
-      "lastModified": "Tue, 22 Dec 2026 04:12:09 GMT",
-      "etag": "\"6b29f899-1851\"",
+      "lastModified": "Tue, 22 Dec 2026 03:11:48 GMT",
+      "etag": "\"6b29ea74-1851\"",
       "cacheControl": "no-cache",
       "contentType": "text/html",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 173
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 192
     },
     {
       "id": "ceobs-iran-update",
@@ -28,8 +28,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 1872
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 2020
     },
     {
       "id": "acled-hormuz-oil",
@@ -39,12 +39,12 @@
       "statusText": "OK",
       "finalUrl": "https://acleddata.com/expert-comment/strait-hormuz-becoming-safer-oil-flows-recover",
       "method": "HEAD",
-      "lastModified": null,
+      "lastModified": "Thu, 31 Dec 2026 03:40:28 GMT",
       "etag": null,
-      "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
-      "contentType": "text/html",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 114
+      "cacheControl": "max-age=1800, public",
+      "contentType": "text/html; charset=utf-8",
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 211
     },
     {
       "id": "acled-me-daily-strikes",
@@ -54,12 +54,12 @@
       "statusText": "OK",
       "finalUrl": "https://acleddata.com/current-crises/daily-data-strikes-across-middle-east",
       "method": "HEAD",
-      "lastModified": null,
+      "lastModified": "Thu, 31 Dec 2026 03:10:48 GMT",
       "etag": null,
-      "cacheControl": "private, no-cache, no-store, must-revalidate, max-age=0",
-      "contentType": "text/html",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 108
+      "cacheControl": "max-age=1800, public",
+      "contentType": "text/html; charset=utf-8",
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 201
     },
     {
       "id": "world-bank-flaring",
@@ -69,12 +69,12 @@
       "statusText": "OK",
       "finalUrl": "https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data",
       "method": "HEAD",
-      "lastModified": "Wed, 30 Dec 2026 09:36:37 GMT",
+      "lastModified": "Tue, 29 Dec 2026 14:15:16 GMT",
       "etag": null,
       "cacheControl": "public, max-age=1",
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 43
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 141
     },
     {
       "id": "emit-catalog",
@@ -88,8 +88,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 31,
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 280,
       "inconclusive": true,
       "note": "The server forbids both HEAD and GET from this checker."
     },
@@ -105,8 +105,8 @@
       "etag": null,
       "cacheControl": "private, max-age=0, must-revalidate, must-revalidate, no-cache, private",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 585
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 773
     },
     {
       "id": "ceobs-ukraine",
@@ -120,7 +120,7 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
+      "checkedAt": "2026-12-31T13:43:05.710Z",
       "responseTimeMs": 1762
     },
     {
@@ -135,8 +135,8 @@
       "etag": null,
       "cacheControl": "public, max-age=0, must-revalidate",
       "contentType": "text/html",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 96
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 188
     },
     {
       "id": "unosat-gaza-city",
@@ -150,8 +150,8 @@
       "etag": "\"68e63af9-2b566a\"",
       "cacheControl": "max-age=2592000, public, private",
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 786
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 628
     },
     {
       "id": "ceobs-sudan",
@@ -165,8 +165,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-31T04:33:21.489Z",
-      "responseTimeMs": 1660
+      "checkedAt": "2026-12-31T13:43:05.710Z",
+      "responseTimeMs": 1778
     }
   ]
 }
