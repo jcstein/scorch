@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:17:23.664Z",
+  "generatedAt": "2027-01-02T12:51:16.197Z",
   "results": [
     {
       "id": "nasa-firms",
@@ -9,12 +9,12 @@
       "statusText": "OK",
       "finalUrl": "https://firms.modaps.eosdis.nasa.gov/map/",
       "method": "HEAD",
-      "lastModified": "Tue, 22 Dec 2026 02:16:51 GMT",
-      "etag": "\"6b29dd93-1851\"",
+      "lastModified": "Tue, 22 Dec 2026 02:17:32 GMT",
+      "etag": "\"6b29ddbc-1851\"",
       "cacheControl": "no-cache",
       "contentType": "text/html",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 229
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 439
     },
     {
       "id": "ceobs-iran-update",
@@ -28,8 +28,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 6858
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 2246
     },
     {
       "id": "acled-hormuz-oil",
@@ -43,8 +43,8 @@
       "etag": null,
       "cacheControl": "max-age=1800, public",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 271
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 275
     },
     {
       "id": "acled-me-daily-strikes",
@@ -58,8 +58,8 @@
       "etag": null,
       "cacheControl": "max-age=1800, public",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 243
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 216
     },
     {
       "id": "world-bank-flaring",
@@ -73,8 +73,8 @@
       "etag": null,
       "cacheControl": "public, max-age=1",
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 109
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 146
     },
     {
       "id": "emit-catalog",
@@ -88,8 +88,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 285,
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 278,
       "inconclusive": true,
       "note": "The server forbids both HEAD and GET from this checker."
     },
@@ -105,8 +105,8 @@
       "etag": null,
       "cacheControl": "private, max-age=0, must-revalidate, must-revalidate, no-cache, private",
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 218
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 688
     },
     {
       "id": "ceobs-ukraine",
@@ -120,8 +120,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 2496
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 1813
     },
     {
       "id": "airwars-gaza",
@@ -135,8 +135,8 @@
       "etag": null,
       "cacheControl": "public, max-age=0, must-revalidate",
       "contentType": "text/html",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 1017
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 1157
     },
     {
       "id": "unosat-gaza-city",
@@ -150,8 +150,8 @@
       "etag": "\"68e63af9-2b566a\"",
       "cacheControl": "max-age=2592000, public, private",
       "contentType": "application/pdf",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 540
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 653
     },
     {
       "id": "ceobs-sudan",
@@ -165,8 +165,8 @@
       "etag": null,
       "cacheControl": null,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2027-01-02T04:17:23.664Z",
-      "responseTimeMs": 2142
+      "checkedAt": "2027-01-02T12:51:16.197Z",
+      "responseTimeMs": 2246
     }
   ]
 }
